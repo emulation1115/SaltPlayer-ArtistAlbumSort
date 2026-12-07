@@ -1,0 +1,69 @@
+{
+  "configs": [
+    {
+      "title": "排序 / Sorting",
+      "config": "config.json",
+      "preferences": [
+        {
+          "key": "sort.enabled",
+          "type": "switch",
+          "title": "启用艺术家 + 专辑排序",
+          "summary": "开启后，在「艺术家」排序里同一艺术家的专辑会连在一起。关闭后完全恢复应用原始排序。",
+          "default_value": true
+        },
+        {
+          "key": "sort.mode",
+          "type": "list",
+          "title": "专辑排序依据",
+          "summary": "决定同一艺术家的专辑按什么顺序排。",
+          "entries": ["发行年份 → 专辑名", "专辑名 → 发行年份", "仅专辑名"],
+          "entry_values": ["year_then_name", "name_then_year", "name_only"],
+          "default_value": "year_then_name"
+        },
+        {
+          "key": "sort.year_desc",
+          "type": "switch",
+          "title": "专辑年份倒序（新专辑在前）",
+          "summary": "仅在选择按发行年份排序时生效。",
+          "default_value": false
+        },
+        {
+          "key": "sort.unknown_year_last",
+          "type": "switch",
+          "title": "年份未知的专辑排在最后",
+          "summary": "没有发行年份信息的专辑统一放到该艺术家的末尾。",
+          "default_value": true
+        },
+        {
+          "key": "sort.track_order",
+          "type": "list",
+          "title": "专辑内曲目排序",
+          "summary": "同一张专辑内按音轨号或标题排序。",
+          "entries": ["音轨号", "标题"],
+          "entry_values": ["number", "title"],
+          "default_value": "number"
+        }
+      ]
+    },
+    {
+      "title": "诊断 / Diagnostics",
+      "config": "config.json",
+      "preferences": [
+        {
+          "type": "button",
+          "title": "打开日志目录",
+          "summary": "查看 artistalbum.log",
+          "arrow_type": "arrow",
+          "on_click": "spw.artistalbum.MainPlugin.openLog"
+        },
+        {
+          "type": "button",
+          "title": "恢复默认设置",
+          "summary": "把所有选项恢复为默认值。",
+          "arrow_type": "none",
+          "on_click": "spw.artistalbum.MainPlugin.resetDefaults"
+        }
+      ]
+    }
+  ]
+}

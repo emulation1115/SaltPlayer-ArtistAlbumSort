@@ -1,0 +1,32 @@
+# ---- Local dependencies (not distributed) ----
+# Salt Player 宿主程序，版权归原作者，且超过 GitHub 单文件限制
+app.jar
+# JDK (large; see README for setup)
+jdk/
+jdk*.zip
+
+# ---- Build output ----
+plugin/out/
+plugin/out-test/
+plugin/dist/
+plugin/build/
+*.class
+
+# ---- Python ----
+__pycache__/
+*.pyc
+
+# ---- Runtime / cache / logs ----
+target.cache
+*.log
+
+# ---- User data ----
+*.db
+spw_copy.db
+
+# ---- IDE / OS ----
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
